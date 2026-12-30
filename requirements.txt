@@ -1,0 +1,9 @@
+torch
+transformers==4.54.1
+peft
+datasets
+accelerate
+numpy
+matplotlib
+scikit-learn
+modal

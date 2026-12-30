@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pt
+*.bin
+*.safetensors
+adapters/
+checkpoints/
+.env
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
